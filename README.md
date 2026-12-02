@@ -1,9 +1,10 @@
 # Stream Memory Manager
 
-[![CI](https://github.com/jerryj6/stream-memory-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/jerryj6/stream-memory-manager/actions/workflows/ci.yml)
-[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![MCP 2025-11-25](https://img.shields.io/badge/MCP-2025--11--25-purple.svg)](https://modelcontextprotocol.io/)
+[![Release](https://img.shields.io/github/v/release/jerryj6/stream-memory-manager?style=flat-square&label=Release)](https://github.com/jerryj6/stream-memory-manager/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/jerryj6/stream-memory-manager/ci.yml?style=flat-square&label=CI)](https://github.com/jerryj6/stream-memory-manager/actions/workflows/ci.yml)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square)](https://www.python.org/downloads/)
+[![MCP 2025-11-25](https://img.shields.io/badge/MCP-2025--11--25-7C3AED?style=flat-square)](https://modelcontextprotocol.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F7A51?style=flat-square)](LICENSE)
 
 **Agent-Driven Context Handoff, Consolidation & Live Verification Pipeline for [Sandbar Stream](https://stream.sandbar.com).**
 
